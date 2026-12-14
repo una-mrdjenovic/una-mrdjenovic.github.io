@@ -97,6 +97,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     [hidden] { display: none !important; }
   </style>
+<style>
+  @keyframes dna-rotate {
+    from { transform: rotateY(0deg); }
+    to   { transform: rotateY(360deg); }
+  }
+  .dna-rotate {
+    animation: dna-rotate 6s linear infinite;
+  }
+</style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased">
   <div class="min-h-[1024px] flex flex-col bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -169,7 +178,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Minimal Scientific Geometric Accent -->
           <div class="hidden lg:flex lg:col-span-4 justify-end" aria-hidden="true">
             <div class="w-64 h-64 rounded-xl bg-surface-subtle border border-outline flex items-center justify-center p-gutter-lg">
-              <svg viewBox="0 0 160 160" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg viewBox="0 0 160 160" class="dna-rotate w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M40 24C40 52 120 52 120 80C120 108 40 108 40 136" stroke="#10B981" stroke-width="3" stroke-linecap="round"></path>
                 <path d="M120 24C120 52 40 52 40 80C40 108 120 108 120 136" stroke="#6366F1" stroke-width="3" stroke-linecap="round"></path>
                 <line x1="52" y1="40" x2="108" y2="40" stroke="#D9E3F6" stroke-width="2" stroke-linecap="round"></line>
